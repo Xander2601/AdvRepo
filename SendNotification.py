@@ -3,7 +3,7 @@ import time
 
 class Notification:
 
-    priority = ('high', 'nornal')
+    priority = ('high', 'normal')
 
     def __init__(self, user_id: str, message: str, send_time: datetime):
         self.user_id = user_id
